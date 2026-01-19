@@ -1,0 +1,78 @@
+########################################
+# Terraform
+########################################
+
+# Terraform local state
+terraform.tfstate
+terraform.tfstate.*
+
+# Terraform working directory
+.terraform/
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Terraform plan output (if saved to file)
+*.tfplan
+
+########################################
+# Sensitive files (DO NOT COMMIT)
+########################################
+
+# Private keys
+*.pem
+*.key
+
+# Environment variables
+.env
+.env.*
+
+########################################
+# Terraform variable files (optional)
+# Uncomment if they contain secrets
+########################################
+# terraform.tfvars
+# *.tfvars
+
+########################################
+# Logs
+########################################
+*.log
+
+########################################
+# OS / Editor junk
+########################################
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# macOS
+.DS_Store
+
+# Linux
+*~
+
+########################################
+# VS Code
+########################################
+
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+########################################
+# CI / Build artifacts
+########################################
+
+target/
+build/
+dist/
+
+########################################
+# Backup / temp files
+########################################
+
+*.bak
+*.tmp
